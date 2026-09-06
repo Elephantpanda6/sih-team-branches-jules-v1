@@ -1,0 +1,6 @@
+
+gradle-8.5-bin.zip
+build/
+app/build/
+.gradle/
+local.properties

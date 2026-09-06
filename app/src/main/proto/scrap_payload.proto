@@ -1,0 +1,18 @@
+syntax = "proto3"; 
+package com.example.sihscrap.proto; 
+option java_package = "com.example.sihscrap.proto"; 
+option java_multiple_files = true; 
+
+message ScrapIntakePayload { 
+  string nonce = 1; 
+  string collector_token = 2; 
+  string category = 3; 
+  float weight_kg = 4; 
+  float rust_percentage = 5; 
+  double payout_inr = 6; 
+  double latitude = 7; 
+  double longitude = 8; 
+  int64 timestamp_epoch = 9; 
+  bool duress_flag = 10; 
+  bytes digital_signature = 11; 
+} 
